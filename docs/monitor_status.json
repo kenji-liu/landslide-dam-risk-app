@@ -1,19 +1,25 @@
 {
-  "updated": "2026-12-24 13:42",
-  "processed_at": "2026-12-24 13:42",
+  "updated": "2026-12-25 08:00",
+  "processed_at": "2026-12-25 08:00",
   "freshness": {
     "status": "stale",
     "label": "資料延遲",
     "latest_acquisition": "2026-10-22",
     "latest_pair": "2026-10-16→2026-10-22",
-    "latency_days": 63,
+    "latency_days": 64,
     "stale_after_days": 14,
-    "message": "最後觀測距今 63 天，已超過 14 天門檻；目前警戒值不能代表即時現況。"
+    "message": "最後觀測距今 64 天，已超過 14 天門檻；目前警戒值不能代表即時現況。"
   },
   "ingest": {
-    "checked_at": "2026-12-24T13:42:54+08:00",
-    "status": "error",
-    "message": "影像取得失敗：HyP3Error: <Response [401]> Invalid authorization token provided: Signature has expired"
+    "checked_at": "2026-12-25T08:00:29+08:00",
+    "status": "submitted",
+    "message": "已送出最新相鄰配對 2026-12-15→2026-12-21；下次排程將輪詢與下載。",
+    "latest_available_acquisition": "2026-12-21",
+    "latest_target_pair": [
+      "20261215",
+      "20261221"
+    ],
+    "job_status": "PENDING"
   },
   "thresholds": {
     "yellow_db": -10.0,
