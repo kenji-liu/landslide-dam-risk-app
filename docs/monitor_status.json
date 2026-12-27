@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-26 08:00",
-  "processed_at": "2026-12-26 08:00",
+  "updated": "2026-12-27 08:00",
+  "processed_at": "2026-12-27 08:00",
   "freshness": {
     "status": "stale",
     "label": "資料延遲",
     "latest_acquisition": "2026-10-22",
     "latest_pair": "2026-10-16→2026-10-22",
-    "latency_days": 65,
+    "latency_days": 66,
     "stale_after_days": 14,
-    "message": "最後觀測距今 65 天，已超過 14 天門檻；目前警戒值不能代表即時現況。"
+    "message": "最後觀測距今 66 天，已超過 14 天門檻；目前警戒值不能代表即時現況。"
   },
   "ingest": {
-    "checked_at": "2026-12-26T08:00:15+08:00",
+    "checked_at": "2026-12-27T08:00:14+08:00",
     "status": "error",
     "message": "HyP3工作失敗：2026-12-15→2026-12-21。為避免重複扣額度，本程式不會自動重送。",
     "latest_available_acquisition": "2026-12-21",
